@@ -1,0 +1,95 @@
+from fastapi import APIRouter
+
+router = APIRouter()
+
+MOCK_PRODUCTS = [
+    {
+        "id": "prod-1",
+        "name": "Minimalist Oak Coffee Table",
+        "description": "Solid oak coffee table with matte black legs.",
+        "price": 420.00,
+        "category": "table",
+        "style_tags": ["minimalist", "modern", "industrial"],
+        "colors": ["#C19A6B", "#000000"],
+        "materials": ["oak", "metal"],
+        "dimensions": {"width": 120, "depth": 60, "height": 45, "unit": "cm"},
+        "image_url": "https://images.unsplash.com/photo-1577140917170-285929d55716?q=80&w=1000&auto=format&fit=crop",
+        "purchase_url": "https://www.amazon.com/s?k=Minimalist+Oak+Coffee+Table",
+        "model_3d_url": None,
+        "in_stock": True,
+    },
+    {
+        "id": "prod-2",
+        "name": "Soft Linen Sectional",
+        "description": "Comfortable L-shaped sectional in beige linen.",
+        "price": 1290.00,
+        "category": "sofa",
+        "style_tags": ["cozy", "neutral", "scandinavian"],
+        "colors": ["#F5F5DC"],
+        "materials": ["linen", "foam", "wood"],
+        "dimensions": {"width": 280, "depth": 180, "height": 85, "unit": "cm"},
+        "image_url": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1000&auto=format&fit=crop",
+        "purchase_url": "https://www.amazon.com/s?k=Soft+Linen+Sectional+Sofa",
+        "model_3d_url": None,
+        "in_stock": True,
+    },
+    {
+        "id": "prod-3",
+        "name": "Teal Velvet Accent Chair",
+        "description": "Mid-century modern armchair in rich teal velvet.",
+        "price": 350.00,
+        "category": "chair",
+        "style_tags": ["mid-century modern", "glam", "colorful"],
+        "colors": ["#008080", "#FFD700"],
+        "materials": ["velvet", "brass"],
+        "dimensions": {"width": 75, "depth": 75, "height": 90, "unit": "cm"},
+        "image_url": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?q=80&w=1000&auto=format&fit=crop",
+        "purchase_url": "https://www.amazon.com/s?k=Teal+Velvet+Accent+Chair",
+        "model_3d_url": None,
+        "in_stock": True,
+    },
+    {
+        "id": "prod-4",
+        "name": "Industrial Floor Lamp",
+        "description": "Matte black floor lamp with adjustable arm.",
+        "price": 120.00,
+        "category": "lighting",
+        "style_tags": ["industrial", "modern", "loft"],
+        "colors": ["#000000"],
+        "materials": ["metal"],
+        "dimensions": {"width": 30, "depth": 30, "height": 160, "unit": "cm"},
+        "image_url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?q=80&w=1000&auto=format&fit=crop",
+        "purchase_url": "https://example.com/buy/lamp",
+        "in_stock": True,
+    },
+    {
+        "id": "prod-5",
+        "name": "Woven Jute Rug",
+        "description": "Natural hand-woven jute rug, sustainable materials.",
+        "price": 180.00,
+        "category": "rug",
+        "style_tags": ["boho", "natural", "scandinavian"],
+        "colors": ["#d0c8b4"],
+        "materials": ["jute"],
+        "dimensions": {"width": 200, "depth": 300, "height": 1, "unit": "cm"},
+        "image_url": "https://images.unsplash.com/photo-1585128719715-46776b56a0d1?q=80&w=1000&auto=format&fit=crop",
+        "purchase_url": "https://example.com/buy/rug",
+        "in_stock": True,
+    },
+    {
+        "id": "prod-6",
+        "name": "Abstract Wall Art Print",
+        "description": "Modern abstract canvas print, framed.",
+        "price": 85.00,
+        "category": "decor",
+        "style_tags": ["modern", "artistic"],
+        "colors": ["#ffffff", "#000000"],
+        "image_url": "https://images.unsplash.com/photo-1507643179173-4613d3953738?q=80&w=1000&auto=format&fit=crop",
+        "in_stock": True,
+    }
+]
+
+
+@router.get("/products")
+async def list_products():
+    return MOCK_PRODUCTS

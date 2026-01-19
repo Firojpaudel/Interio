@@ -1,0 +1,7 @@
+[project]
+name = "shopping-backend"
+version = "0.1.0"
+dependencies = []
+
+[tool.pyright]
+reportMissingImports = false

@@ -1,0 +1,18 @@
+node_modules
+dist
+build
+.DS_Store
+.env
+.venv
+__pycache__
+*.pyc
+docker/qdrant_data
+docker/postgres_data
+shopping_agent_guide.md
+
+# Plasmo / Extension
+.plasmo
+packages/extension/.plasmo
+.parcel-cache
+packages/extension/build
+packages/extension/dist

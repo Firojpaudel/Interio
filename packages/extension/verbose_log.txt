@@ -1,0 +1,596 @@
+
+> @shopping/extension@0.1.0 dev C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension
+> plasmo dev "--verbose"
+
+≡ƒƒí 0      | Running command: dev
+≡ƒƒú Plasmo v0.90.5
+≡ƒö┤ The Browser Extension Framework
+≡ƒö╡ INFO   | Starting the extension development server...
+≡ƒƒí 1      | Starting dev server on localhost:57616, HMR on localhost:57617...
+≡ƒö╡ INFO   | Building for target: chrome-mv3
+≡ƒƒí 2      | Creating Manifest Factory...
+≡ƒƒí 3      | Ensure exists: C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo
+≡ƒƒí 4      | C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\assets\icon.png found, creating resized icons
+≡ƒƒí 5      | Creating static templates for popup
+≡ƒƒí 6      | Creating static templates for options
+≡ƒƒí 7      | Creating static templates for newtab
+≡ƒƒí 8      | Creating static templates for devtools
+≡ƒƒí 9      | Creating static templates for sidepanel
+≡ƒƒí 10     | {
+  messageHandlerList: [],
+  externalMessageHandlerList: [],
+  portHandlerList: []
+}
+≡ƒƒí 11     | Hash changed, updating manifest
+≡ƒƒí 12     | Watching the following files: Set(135) {
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\package.json',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.chrome.local',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.dev.local',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.development.local',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.local',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.chrome',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.dev',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env.development',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\.env',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.chrome.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.development.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.chrome.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.development.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\content.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.chrome.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.development.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.chrome.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.development.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sandbox.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.chrome.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.chrome.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.development.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.development.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.ts',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.chrome.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.chrome.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.development.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.development.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\background\\index.js',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\popup\\index.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\options\\index.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\devtools\\index.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.chrome.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.development.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\newtab\\index.jsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel\\index.chrome.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel\\index.development.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel\\index.tsx',
+  'C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping_extension\\packages\\extension\\src\\sidepanel.chrome.jsx',
+  ... 35 more items
+}
+≡ƒö╡ INFO   | Loaded environment variables from: []
+≡ƒöä Building≡ƒƒí 0      | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 1      | Adding icons
+≡ƒƒí 2      | Adding default_icon
+≡ƒƒí 3      | Adding default_popup
+≡ƒƒí 4      | Adding page
+≡ƒƒí 5      | Adding default_path
+≡ƒƒí 6      | + Finished transforming manifest
+
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+                    
+≡ƒƒí 13     | SyntaxError: JSON5: invalid character 'm' at 1:1
+    at syntaxError (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\json5@2.2.3\node_modules\json5\lib\parse.js:1110:17)
+    at invalidChar (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\json5@2.2.3\node_modules\json5\lib\parse.js:1055:12)
+    at Object.value (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\json5@2.2.3\node_modules\json5\lib\parse.js:309:15)
+    at lex (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\json5@2.2.3\node_modules\json5\lib\parse.js:100:42)
+    at Object.parse (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\json5@2.2.3\node_modules\json5\lib\parse.js:25:17)
+    at $83c796b2b9543406$export$98e6a39c04603d36 (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@mischnic+json-sourcemap@0.1.1\node_modules\@mischnic\json-sourcemap\dist\index.js:84:82)
+    at generateJSONCodeHighlights (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@parcel+diagnostic@2.9.3\node_modules\@parcel\diagnostic\lib\diagnostic.js:147:66)
+    at configHydrator (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@parcel+transformer-postcss@2.9.3_@parcel+core@2.9.3\node_modules\@parcel\transformer-postcss\lib\loadConfig.js:89:70)
+    at async loadPluginConfig (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@parcel+core@2.9.3\node_modules\@parcel\core\lib\requests\ConfigRequest.js:52:21)
+    at async Transformation.loadTransformerConfig (C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@parcel+core@2.9.3\node_modules\@parcel\core\lib\Transformation.js:488:5)
+≡ƒö┤ ERROR  | JSON5: invalid character 'm' at 1:1
+≡ƒöä Building
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+                    
+≡ƒö┤ ERROR  | Could not resolve module "postcss" from "C:\\Users\\firoj\\OneDrive\\Desktop\\Neura-guard\\shopping\_extension\\packages\\extension\\src\\styles\\globals.css"
+≡ƒƒí 14     | Autoinstall is disabled, please install this package manually and restart Parcel.
+≡ƒö╡ INFO   | package.json changed, updating manifest overrides. You might need to restart the dev server.
+≡ƒöä Building
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.≡ƒƒí 0      | @plasmohq/parcel-bundler
+
+≡ƒöä Building..≡ƒƒí 0      | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 1      | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 2      | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 3      | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+
+≡ƒöä Building...
+≡ƒöä Building   ≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 0      | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 0      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+≡ƒƒí 0      | @plasmohq/parcel-packager
+≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 0      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+≡ƒƒí 0      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+
+≡ƒöä Building.
+                    
+≡ƒƒó DONE   | Extension re-packaged in 4518ms! ≡ƒÜÇ
+≡ƒöä Building
+≡ƒöä Building..
+                    
+≡ƒƒó DONE   | Extension re-packaged in 742ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 1      | @plasmohq/parcel-bundler
+
+≡ƒöä Building...≡ƒƒí 4      | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 5      | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 6      | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 7      | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+
+≡ƒöä Building   ≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 2      | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+≡ƒƒí 2      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+≡ƒƒí 1      | @plasmohq/parcel-packager
+
+≡ƒöä Building.≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 2      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+≡ƒƒí 2      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1362ms! ≡ƒÜÇ
+≡ƒöä Building
+≡ƒöä Building..≡ƒƒí 2      | @plasmohq/parcel-bundler
+≡ƒƒí 8      | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 9      | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 10     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 11     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+
+≡ƒöä Building...≡ƒƒí 2      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 4      | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 5      | optimizer-es: skipped
+≡ƒƒí 2      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 2      | @plasmohq/parcel-packager
+≡ƒƒí 4      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 5      | optimizer-es: skipped
+≡ƒƒí 2      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+
+≡ƒöä Building   ≡ƒƒí 4      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 5      | optimizer-es: skipped
+≡ƒƒí 2      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 4      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 5      | optimizer-es: skipped
+
+≡ƒöä Building.
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1354ms! ≡ƒÜÇ
+≡ƒöä Building
+≡ƒöä Building..≡ƒƒí 3      | @plasmohq/parcel-packager
+≡ƒƒí 3      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 6      | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 7      | optimizer-es: skipped
+≡ƒƒí 3      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 6      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 7      | optimizer-es: skipped
+≡ƒƒí 3      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+
+≡ƒöä Building...≡ƒƒí 6      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 7      | optimizer-es: skipped
+≡ƒƒí 3      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+
+≡ƒöä Building   ≡ƒƒí 6      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 7      | optimizer-es: skipped
+
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1349ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 4      | @plasmohq/parcel-packager
+
+≡ƒöä Building.≡ƒƒí 4      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 8      | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 9      | optimizer-es: skipped
+≡ƒƒí 4      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 8      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 9      | optimizer-es: skipped
+≡ƒƒí 4      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 4      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 8      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 9      | optimizer-es: skipped
+
+≡ƒöä Building..≡ƒƒí 8      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 9      | optimizer-es: skipped
+
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1006ms! ≡ƒÜÇ
+≡ƒƒí 15     | Adding content script:  C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+≡ƒƒí 16     | Hash changed, updating manifest
+≡ƒöä Building≡ƒƒí 0      | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 1      | Adding icons
+≡ƒƒí 2      | Adding default_icon
+≡ƒƒí 3      | Adding default_popup
+≡ƒƒí 4      | Adding page
+≡ƒƒí 5      | Adding default_path
+≡ƒƒí 6      | + Finished transforming manifest
+≡ƒƒí 3      | @plasmohq/parcel-bundler
+≡ƒƒí 12     | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 13     | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 14     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 15     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+≡ƒƒí 16     | @plasmohq/parcel-runtime Injecting << script-runtime >> for content.[hash].js 877ecabd0e20e352 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building...≡ƒƒí 5      | @plasmohq/parcel-packager
+≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate content.0e20e352.js content.[hash].js
+≡ƒƒí 0      | @plasmohq/optimizer-es:  content.0e20e352.js content.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+≡ƒƒí 5      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 10     | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 11     | optimizer-es: skipped
+
+≡ƒöä Building   ≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 0      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 0      | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+≡ƒƒí 0      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 1      | optimizer-es: skipped
+
+≡ƒöä Building.
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1357ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 7      | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 8      | Adding icons
+≡ƒƒí 9      | Adding default_icon
+≡ƒƒí 10     | Adding default_popup
+≡ƒƒí 11     | Adding page
+≡ƒƒí 12     | Adding default_path
+≡ƒƒí 13     | + Finished transforming manifest
+
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   ≡ƒƒí 4      | @plasmohq/parcel-bundler
+≡ƒƒí 17     | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 18     | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 19     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 20     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+≡ƒƒí 21     | @plasmohq/parcel-runtime Injecting << script-runtime >> for content.[hash].js 877ecabd0e20e352 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building.
+≡ƒöä Building..≡ƒƒí 6      | @plasmohq/parcel-packager
+
+≡ƒöä Building...
+                    
+≡ƒƒó DONE   | Extension re-packaged in 3520ms! ≡ƒÜÇ
+≡ƒö╡ INFO   | package.json changed, updating manifest overrides. You might need to restart the dev server.
+≡ƒöä Building≡ƒƒí 17     | Hash changed, updating manifest
+≡ƒö╡ INFO   | package.json changed, updating manifest overrides. You might need to restart the dev server.
+
+≡ƒöä Building   
+≡ƒöä Building.≡ƒƒí 14     | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 15     | Adding icons
+≡ƒƒí 16     | Adding default_icon
+≡ƒƒí 17     | Adding default_popup
+≡ƒƒí 18     | Adding page
+≡ƒƒí 19     | Adding default_path
+≡ƒƒí 20     | + Finished transforming manifest
+
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   ≡ƒƒí 5      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 10     | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 11     | optimizer-es: skipped
+≡ƒƒí 5      | @plasmohq/parcel-optimizer-encapsulate content.0e20e352.js content.[hash].js
+≡ƒƒí 10     | @plasmohq/optimizer-es:  content.0e20e352.js content.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 11     | optimizer-es: skipped
+≡ƒƒí 7      | @plasmohq/parcel-packager
+≡ƒƒí 6      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 12     | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 13     | optimizer-es: skipped
+≡ƒƒí 6      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 12     | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 13     | optimizer-es: skipped
+≡ƒƒí 5      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+
+≡ƒöä Building.≡ƒƒí 10     | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 11     | optimizer-es: skipped
+
+                    
+≡ƒƒó DONE   | Extension re-packaged in 1860ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 21     | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 22     | Adding icons
+≡ƒƒí 23     | Adding default_icon
+≡ƒƒí 24     | Adding default_popup
+≡ƒƒí 25     | Adding page
+≡ƒƒí 26     | Adding default_path
+≡ƒƒí 27     | + Finished transforming manifest
+
+≡ƒöä Building..
+≡ƒöä Building...≡ƒƒí 5      | @plasmohq/parcel-bundler
+≡ƒƒí 22     | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 23     | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 24     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 25     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+≡ƒƒí 26     | @plasmohq/parcel-runtime Injecting << script-runtime >> for content.[hash].js 877ecabd0e20e352 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building   
+≡ƒöä Building.≡ƒƒí 8      | @plasmohq/parcel-packager
+
+≡ƒöä Building..
+                    
+≡ƒƒó DONE   | Extension re-packaged in 2624ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 9      | @plasmohq/parcel-packager
+≡ƒƒí 6      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+
+≡ƒöä Building...≡ƒƒí 12     | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 13     | optimizer-es: skipped
+≡ƒƒí 6      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 7      | @plasmohq/parcel-optimizer-encapsulate content.0e20e352.js content.[hash].js
+≡ƒƒí 12     | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 13     | optimizer-es: skipped
+≡ƒƒí 7      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 8      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 14     | @plasmohq/optimizer-es:  content.0e20e352.js content.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 15     | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 16     | optimizer-es: skipped
+≡ƒƒí 17     | optimizer-es: skipped
+≡ƒƒí 14     | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 15     | optimizer-es: skipped
+
+≡ƒöä Building   
+                    
+≡ƒƒó DONE   | Extension re-packaged in 984ms! ≡ƒÜÇ
+≡ƒöä Building
+≡ƒöä Building.
+≡ƒöä Building..≡ƒƒí 6      | @plasmohq/parcel-bundler
+≡ƒƒí 27     | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 28     | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 29     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 30     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+≡ƒƒí 31     | @plasmohq/parcel-runtime Injecting << script-runtime >> for content.[hash].js 877ecabd0e20e352 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building...≡ƒƒí 9      | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 18     | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 19     | optimizer-es: skipped
+≡ƒƒí 1      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 2      | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+
+≡ƒöä Building   ≡ƒƒí 2      | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 3      | optimizer-es: skipped
+
+≡ƒöä Building.
+                    
+≡ƒƒó DONE   | Extension re-packaged in 3086ms! ≡ƒÜÇ
+≡ƒö╡ INFO   | package.json changed, updating manifest overrides. You might need to restart the dev server.
+≡ƒö╡ INFO   | package.json changed, updating manifest overrides. You might need to restart the dev server.
+≡ƒöä Building≡ƒƒí 18     | Hash changed, updating manifest
+
+≡ƒöä Building..≡ƒƒí 28     | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 29     | Adding icons
+≡ƒƒí 30     | Adding default_icon
+≡ƒƒí 31     | Adding default_popup
+≡ƒƒí 32     | Adding page
+≡ƒƒí 33     | Adding default_path
+≡ƒƒí 34     | + Finished transforming manifest
+
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.≡ƒƒí 19     | Adding content script:  C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   
+≡ƒöä Building.
+≡ƒöä Building..
+≡ƒöä Building...
+≡ƒöä Building   ≡ƒƒí 7      | @plasmohq/parcel-optimizer-encapsulate plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js
+≡ƒƒí 14     | @plasmohq/optimizer-es:  plasmo-default-background.72327d5a.js plasmo-default-background.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 15     | optimizer-es: skipped
+≡ƒƒí 10     | @plasmohq/parcel-optimizer-encapsulate content.0e20e352.js content.[hash].js
+≡ƒƒí 20     | @plasmohq/optimizer-es:  content.0e20e352.js content.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 21     | optimizer-es: skipped
+≡ƒƒí 10     | @plasmohq/parcel-packager
+≡ƒƒí 11     | @plasmohq/parcel-optimizer-encapsulate popup.58e4cc8a.js popup.[hash].js
+≡ƒƒí 22     | @plasmohq/optimizer-es:  popup.58e4cc8a.js popup.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 23     | optimizer-es: skipped
+
+≡ƒöä Building.≡ƒƒí 7      | @plasmohq/parcel-optimizer-encapsulate sidepanel.2b2d7a6d.js sidepanel.[hash].js
+≡ƒƒí 8      | @plasmohq/parcel-optimizer-encapsulate options.f026a9b2.js options.[hash].js
+≡ƒƒí 16     | @plasmohq/optimizer-es:  options.f026a9b2.js options.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 14     | @plasmohq/optimizer-es:  sidepanel.2b2d7a6d.js sidepanel.[hash].js C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension
+≡ƒƒí 17     | optimizer-es: skipped
+≡ƒƒí 15     | optimizer-es: skipped
+
+≡ƒöä Building..
+                    
+≡ƒƒó DONE   | Extension re-packaged in 4847ms! ≡ƒÜÇ
+≡ƒöä Building
+                    
+≡ƒƒó DONE   | Extension re-packaged in 37ms! ≡ƒÜÇ
+≡ƒöä Building≡ƒƒí 35     | @plasmohq/parcel-transformer-manifest
+≡ƒƒí 36     | Adding icons
+≡ƒƒí 37     | Adding default_icon
+≡ƒƒí 38     | Adding default_popup
+≡ƒƒí 39     | Adding page
+≡ƒƒí 40     | Adding default_path
+≡ƒƒí 41     | + Finished transforming manifest
+
+≡ƒöä Building...
+≡ƒöä Building   ≡ƒƒí 7      | @plasmohq/parcel-bundler
+≡ƒƒí 32     | @plasmohq/parcel-runtime Injecting << page-runtime >> for popup.[hash].js eb2074bc58e4cc8a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\popup.tsx
+≡ƒƒí 33     | @plasmohq/parcel-runtime Injecting << page-runtime >> for options.[hash].js 33c66b8ff026a9b2 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\options.tsx
+≡ƒƒí 34     | @plasmohq/parcel-runtime Injecting << page-runtime >> for sidepanel.[hash].js 6323bcde2b2d7a6d C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\.plasmo\static\sidepanel.tsx
+≡ƒƒí 35     | @plasmohq/parcel-runtime Injecting << background-service-runtime >> for plasmo-default-background.[hash].js 3dc6f0c872327d5a C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\node_modules\.pnpm\@plasmohq+parcel-transformer-manifest@0.21.0\node_modules\@plasmohq\parcel-transformer-manifest\runtime\plasmo-default-background.ts
+≡ƒƒí 36     | @plasmohq/parcel-runtime Injecting << script-runtime >> for content.[hash].js 877ecabd0e20e352 C:\Users\firoj\OneDrive\Desktop\Neura-guard\shopping_extension\packages\extension\src\content.ts
+
+≡ƒöä Building.≡ƒƒí 11     | @plasmohq/parcel-packager
+
+≡ƒöä Building..
+                    
+≡ƒƒó DONE   | Extension re-packaged in 2246ms! ≡ƒÜÇ
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 3221225786.

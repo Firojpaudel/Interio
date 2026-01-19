@@ -1,0 +1,12 @@
+{
+  "name": "@shopping/cms",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "payload dev",
+    "build": "payload build"
+  },
+  "dependencies": {
+    "payload": "^2.0.0"
+  }
+}
